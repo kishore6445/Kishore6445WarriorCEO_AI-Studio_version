@@ -1,0 +1,6 @@
+{
+  "name": "The Warrior CEO — Executive Command",
+  "description": "Principle-centered executive command dashboard featuring operational choreography, tactical daily logging, weekly big rocks, Eisenhower strategic triage with a unified active focus engine, and daily planning protocols.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
